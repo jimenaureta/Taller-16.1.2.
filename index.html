@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dog Gallery (Dog CEO API)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Dog Gallery</h1>
+    <p>API: dog.ceo</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label for="breedSelect">Raza:</label>
+      <select id="breedSelect">
+        <option value="">— elegir —</option>
+      </select>
+
+      <label for="countInput" class="sr">Cantidad</label>
+      <input id="countInput" type="number" min="1" max="50" value="6" />
+      <button id="byBreedBtn">Cargar por raza</button>
+
+      <button id="randomBtn">Random global</button>
+    </section>
+
+    <section id="gallery" class="grid"></section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+  </main>
+
+  <footer class="container">
+    <small>
+      Fuente: <a href="https://dog.ceo/dog-api/documentation/" target="_blank" rel="noreferrer">Dog API</a>
+    </small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
